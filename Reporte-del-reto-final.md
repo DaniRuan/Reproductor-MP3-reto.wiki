@@ -663,6 +663,7 @@ Todo lo realizado en el código anterior luce gráficamente de la siguiente mane
 
 ![interfaz](https://user-images.githubusercontent.com/100893800/174156457-ca1b35ce-479e-4f30-a8db-d734d8037a86.png)
 
+En la anterior imágen podemos observar que los elementos que componene a la interfaz son: Una lista en la cual podemos visualizar a cada una de las canciones que tenemos disponibles para seleccionar, contamos además con tres Line edit que mostrarán cada uno de los datos relevantes de la canción que se está tocando en ese momento, podemos observar también varios botones, entre los que se encuentran: El botón de Play/Pause, el botón para adelantar una canción, el botón para atrasar una canción, el botón para reiniciar una canción y el botón para colocar en aleatorio el reproductor, cada uno de los botones está debidamente etiquetado para no confundir al usuario. Además de esto contamos con una barra de progreso, la cual permite visualizar el avance de reproducción que una canción tiene.
 
 ## **Resultados** 
 
