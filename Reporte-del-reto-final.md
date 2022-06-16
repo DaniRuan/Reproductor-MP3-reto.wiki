@@ -2,7 +2,7 @@
 
 Daniel Ruán Aguilar - A01731921
 
-Fredy Canseco Santos - A
+Fredy Canseco Santos - A01735589
 
 **Introducción**
 
