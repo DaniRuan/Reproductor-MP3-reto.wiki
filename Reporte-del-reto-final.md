@@ -4,11 +4,11 @@ Daniel Ruán Aguilar - A01731921
 
 Fredy Canseco Santos - A01735589
 
-**Introducción**
+## **Introducción**
 
 Este reporte describe la funcionalidad del reto, que consiste en un reproductor de MP3. Su interfaz fue creado en Qt designer y programado con lenguaje Python, se programó un teclado matricial con FreeRTOS a través de arduino usando lenguaje C para que el valor de las teclas se envían por UART a la Raspberry; dependiendo de que tecla se presionara en el teclado hace una función diferente en la interfaz, tales como pausa, siguiente, atrás, reiniciar, aleatorio y con los números selecciona que número de canción enlistada reproducir. La funcionalidad de estas teclas también sirven desde los botones creados en la interfaz.
 
-**Conexiones**
+ ## **Conexiones**
 
 En arduino se conectaron las filas a  PB3, PB2, PB1, PB0 para hacer el barrido de ceros y las columnas se conectaron de una manera que las interrupciones funcionaran correctamente (posteriormente se explicará en el código de arduino).
 En la raspberry se conecto la pantalla OLED de la siguiente manera: SCL -> SCL3(pin 5), SDA -> SDA3 (pin 3), VCC -> 3v3 power, GND -> Ground
