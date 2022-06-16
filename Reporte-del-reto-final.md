@@ -16,7 +16,7 @@ En la raspberry se conecto la pantalla OLED de la siguiente manera: SCL -> SCL3(
 ![image](https://user-images.githubusercontent.com/93226207/174120421-150a3a1f-2787-4497-b063-89dbdc06ec8a.png)
 
 
-**Código arduino**
+## **Código arduino**
 
 Para la implementación de la comunicación del teclado se empezó con la programación de interrupciones con semáforos usando freeRTOS (las secciones del código se explican con comentarios)
 
@@ -425,14 +425,14 @@ void USART_Transmit_String(unsigned char * pdata)
 }
 //////////////////////////////////////////////////////////////
 ```
-**Códigos python**
+## **Códigos python**
 
-**Resultados** 
+## **Resultados** 
 
 A continuación se anexa el video de evidencia donde se explica brevemente los códigos y el funcionamiento de los componentes implementados:
 
 
-**Conclusión**
+## **Conclusión**
 
 Consideramos que este proyecto aplica todo lo que vimos en la unidad de formación. El módulo de freeRtos nos ayudó a implementar la comunicación de las teclas por UART con la creación de un programa que trabaja en tiempo real y plantear que tareas son más importantes por realizar en un tiempo determinado. El módulo de microcontroladores  y el de organización computacional nos ayudó a reconocer que interrupciones son las más adecuadas para utilizarlas en nuestro proyecto, junto con su inicialización y mandar a dormir el microcontrolador ATMEGA328P usando los registros correctos. Finalmente, el módulo de sistemas embebidos nos brindo las herramientas necesarias para hacer la interfaz del reproductor. Definitivamente, todos estos aprendizajes los podremos implementar en un futuro para nuestra carrera.
 
